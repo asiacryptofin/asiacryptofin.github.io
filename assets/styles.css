@@ -177,7 +177,8 @@ h3 { font-size: 1.35rem; }
 .keynote-talk span { display: block; margin-bottom: 3px; color: var(--teal); font-size: .68rem; font-weight: 900; letter-spacing: .13em; text-transform: uppercase; }
 .keynote-abstract { margin-top: 18px; font-weight: 400; line-height: 1.65; }
 .keynote-abstract p, .keynote-bio p { margin: 0 0 12px; color: rgba(255,255,255,.7); font-size: .95rem; }
-.keynote-abstract p { margin-bottom: 0; }
+.keynote-abstract p:last-child { margin-bottom: 0; }
+.keynote-abstract strong { color: var(--white); }
 .keynote-bio p:last-child { margin-bottom: 0; }
 
 .selection-grid { display: grid; grid-template-columns: .95fr 1.05fr; gap: 80px; align-items: center; }
